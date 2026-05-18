@@ -1,0 +1,12 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Ajouter une voiture - Véhicloc{% endblock %}
+
+{% block body %}
+<section id="add">
+    <a href="{{ path('app_accueil') }}">← Retour</a>
+    <h1>Ajouter une voiture</h1>
+
+    {{ form(form) }}
+</section>
+{% endblock %}
